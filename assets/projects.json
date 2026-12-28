@@ -409,7 +409,7 @@
     ],
     "short": "Planetary gearboxes need four different tests, run from one place, with a report for every result.",
     "problem": "Run-In, Backlash, Backdriving and Run-Out tests each produce their own results. Operators need to select and start a test at the machine and get a consistent report without handling data files by hand.",
-    "solution": "A Windows application that works alongside the machine’s Mitsubishi PLC and Pro-face HMI. The operator selects and starts the test on the HMI. The application follows the test status from the PLC over SLMP, loads the result file once the test is complete, calculates the results and creates a PDF report. Currently in development.",
+    "solution": "A Windows application that works alongside the machine’s Mitsubishi PLC and Pro-face HMI. The operator selects and starts the test on the HMI. The application follows the test over SLMP and shows live values and graphs while it runs. When the PLC reports the test complete, it loads the logger’s CSV file, calculates the result against the recipe and creates the report. Currently in development.",
     "flow": [
       "Select test on HMI",
       "PLC runs the test",
@@ -419,19 +419,19 @@
     ],
     "features": [
       "Four tests in one application: Run-In, Backlash, Backdriving and Run-Out",
-      "Test selection and start from the Pro-face HMI",
-      "Results loaded only after the PLC reports the test complete",
-      "Automatic PDF report, with files kept on the local PC"
+      "Live torque, speed and angle graphs while a test is running",
+      "OK / NG result calculated from the recorded CSV file and the recipe limits",
+      "PDF and Excel reports, test history and alarm history"
     ],
     "hardware": [
-      "Mitsubishi FX5U PLC",
+      "Mitsubishi MELSEC PLC",
       "Pro-face HMI"
     ],
     "software": [
       "C# WinForms (.NET Framework 4.8)",
       "SLMP communication with the PLC",
       "CSV result import",
-      "Automatic PDF reports"
+      "PDF and Excel reports"
     ],
     "tags": [
       "In development",
@@ -482,6 +482,50 @@
       "Mitsubishi PLC",
       "Banner camera",
       "SQL Server"
+    ]
+  },
+  {
+    "id": "qrtrace",
+    "no": "12",
+    "title": "QR Code Traceability & Station Interlock System",
+    "industry": "Tyre manufacturing · Label traceability",
+    "cats": [
+      "rfid",
+      "automation",
+      "dotnet"
+    ],
+    "short": "Every part must leave the line with its own matching label, and no part may skip a step.",
+    "problem": "On a two-station line, a label placed on the wrong part breaks traceability. The line needed a check on every part, with the next part held back until the current one is verified and saved.",
+    "solution": "A Windows application that scans the part QR at Station 1 and locks the station while the machine process runs. It then prints a label with the same code, which the operator applies and scans at Station 2. The original, printed and re-scanned codes must all match before the result is saved and the next part is released. Software testing is complete with a simulated PLC; site acceptance is the next step.",
+    "flow": [
+      "Part QR scan + lock",
+      "PLC machine process",
+      "Label print",
+      "Label re-scan + match",
+      "Save + release"
+    ],
+    "features": [
+      "Three-way check: part code, printed code and re-scanned code must match",
+      "Station interlock: the next part is accepted only after the result is saved",
+      "Reprint, reject and supervisor reset, with the reason recorded",
+      "Results kept on the PC if the database is down, then saved automatically"
+    ],
+    "hardware": [
+      "Zebra DS2208 scanners",
+      "TSC TTP-244 Pro label printer",
+      "Mitsubishi FX5S PLC"
+    ],
+    "software": [
+      "C# WinForms (.NET Framework 4.7)",
+      "SLMP and Modbus TCP communication",
+      "SQL Server or local file storage",
+      "CSV and Excel production reports"
+    ],
+    "tags": [
+      "In testing",
+      "QR verification",
+      "Mitsubishi PLC",
+      "Station interlock"
     ]
   }
 ]
