@@ -3,13 +3,13 @@
     "id": "y9t",
     "no": "01",
     "title": "Y9T End-of-Line Test Station",
-    "industry": "Manufacturing \u00b7 End-of-line QA",
+    "industry": "Manufacturing · End-of-line QA",
     "cats": [
       "testing",
       "automation",
       "dotnet"
     ],
-    "short": "Every Y9T unit needed a fast, consistent final check \u2014 with recorded results for each part.",
+    "short": "Every Y9T unit needed a fast, consistent final check — with recorded results for each part.",
     "problem": "Final verification of every Y9T unit had to be consistent, fast and fully traceable, with clear pass/fail records.",
     "solution": "A turnkey station at the final verification zone. When a part is clamped, the software handshakes with the PLC, runs 14 parametric, resistance and sensor checks in parallel, applies a pass/fail matrix with auto-retest tolerance, prints a serialised QA label and logs every result against the production serial number.",
     "flow": [
@@ -28,7 +28,7 @@
     "hardware": [
       "Siemens S7-1200 PLC",
       "Pneumatic clamping cylinders",
-      "Analog load sensors (0\u201310 V)",
+      "Analog load sensors (0–10 V)",
       "Zebra thermal label printer"
     ],
     "software": [
@@ -48,7 +48,7 @@
     "id": "yg8",
     "no": "02",
     "title": "YG8 End-of-Line Quality & Safety Station",
-    "industry": "Manufacturing \u00b7 End-of-line QA",
+    "industry": "Manufacturing · End-of-line QA",
     "cats": [
       "testing",
       "automation",
@@ -73,7 +73,7 @@
     "hardware": [
       "Mitsubishi FX5U PLC",
       "Banner safety light curtains",
-      "Pressure transducers (4\u201320 mA)",
+      "Pressure transducers (4–20 mA)",
       "21-inch industrial touch PC"
     ],
     "software": [
@@ -93,14 +93,14 @@
     "id": "sms",
     "no": "03",
     "title": "Production Progress SMS Alerts",
-    "industry": "Manufacturing \u00b7 Plant operations",
+    "industry": "Manufacturing · Plant operations",
     "cats": [
       "reporting",
       "dotnet"
     ],
-    "short": "Supervisors and maintenance learned about stoppages and missed targets too late \u2014 often only at shift end.",
+    "short": "Supervisors and maintenance learned about stoppages and missed targets too late — often only at shift end.",
     "problem": "Shift supervisors and maintenance teams found out about line stoppages and missed hourly targets too late to act on them.",
-    "solution": "A Windows service that monitors line registers and databases, compares hourly progress with the schedule and sends SMS summaries through an industrial GSM modem to a tiered roster of managers, engineers and maintenance \u2014 with immediate alarms when downtime exceeds a threshold.",
+    "solution": "A Windows service that monitors line registers and databases, compares hourly progress with the schedule and sends SMS summaries through an industrial GSM modem to a tiered roster of managers, engineers and maintenance — with immediate alarms when downtime exceeds a threshold.",
     "flow": [
       "PLC / DB polling",
       "Target vs actual",
@@ -136,14 +136,14 @@
     "id": "email",
     "no": "04",
     "title": "Automated Shift Production Reports",
-    "industry": "Manufacturing \u00b7 Production reporting",
+    "industry": "Manufacturing · Production reporting",
     "cats": [
       "reporting",
       "dotnet"
     ],
     "short": "Daily output, scrap and OEE were logged by hand on paper, taking time and inviting errors.",
-    "problem": "Line output, scrap and downtime were recorded manually on paper every shift \u2014 slow, error-prone and hard to analyse.",
-    "solution": "A scheduled reporting service that runs at the end of each shift, aggregates production, scrap, downtime and station pace from SQL, calculates OEE, and emails multi-tab Excel workbooks and PDF summaries with charts \u2014 over authenticated SMTP with a backup relay.",
+    "problem": "Line output, scrap and downtime were recorded manually on paper every shift — slow, error-prone and hard to analyse.",
+    "solution": "A scheduled reporting service that runs at the end of each shift, aggregates production, scrap, downtime and station pace from SQL, calculates OEE, and emails multi-tab Excel workbooks and PDF summaries with charts — over authenticated SMTP with a backup relay.",
     "flow": [
       "Shift end",
       "SQL aggregation",
@@ -178,15 +178,15 @@
     "id": "magnatest",
     "no": "05",
     "title": "Magnatest-D Eddy-Current Sorting & Reporting",
-    "industry": "Automotive fasteners \u00b7 NDT",
+    "industry": "Automotive fasteners · NDT",
     "cats": [
       "testing",
       "automation",
       "dotnet"
     ],
-    "short": "Heat-treated fasteners needed individual hardness checks \u2014 sampling left gaps in inspection coverage.",
+    "short": "Heat-treated fasteners needed individual hardness checks — sampling left gaps in inspection coverage.",
     "problem": "Heat-treated automotive fasteners needed every part verified for hardness and permeability deviations; manual sampling left gaps.",
-    "solution": "An acquisition and sorting interface for FOERSTER Magnatest-D eddy-current instruments. It streams impedance vectors over RS-232, matches them against calibrated master-part tolerance curves, and fires pneumatic gates to route each part to OK, Re-treat or Scrap \u2014 with batch histograms for metallurgical tracking.",
+    "solution": "An acquisition and sorting interface for FOERSTER Magnatest-D eddy-current instruments. It streams impedance vectors over RS-232, matches them against calibrated master-part tolerance curves, and fires pneumatic gates to route each part to OK, Re-treat or Scrap — with batch histograms for metallurgical tracking.",
     "flow": [
       "Photo-eye trigger",
       "Magnatest-D (RS-232)",
@@ -223,14 +223,14 @@
     "id": "andon",
     "no": "06",
     "title": "Andon Shop-Floor Visual Management",
-    "industry": "Manufacturing \u00b7 Shop floor",
+    "industry": "Manufacturing · Shop floor",
     "cats": [
       "reporting",
       "automation"
     ],
-    "short": "Bottlenecks, stoppages and maintenance calls weren\u2019t visible to everyone on the floor in real time.",
+    "short": "Bottlenecks, stoppages and maintenance calls weren’t visible to everyone on the floor in real time.",
     "problem": "Line status, bottlenecks and maintenance calls were not visible to the whole floor as they happened, slowing the response.",
-    "solution": "Overhead 65-inch line displays showing live throughput, takt-time progress, Andon cord pulls and maintenance response timers \u2014 driven by a SignalR hub with colour-coded status and audible alarms for critical faults.",
+    "solution": "Overhead 65-inch line displays showing live throughput, takt-time progress, Andon cord pulls and maintenance response timers — driven by a SignalR hub with colour-coded status and audible alarms for critical faults.",
     "flow": [
       "Andon buttons + PLC I/O",
       "SignalR hub",
@@ -266,7 +266,7 @@
     "id": "fgscan",
     "no": "07",
     "title": "Finished-Goods Scan & Dispatch Confirmation",
-    "industry": "Manufacturing \u00b7 Packing & dispatch",
+    "industry": "Manufacturing · Packing & dispatch",
     "cats": [
       "rfid",
       "automation",
@@ -311,13 +311,13 @@
     "id": "rfid",
     "no": "08",
     "title": "High-Speed Conveyor RFID Encoding",
-    "industry": "Manufacturing \u00b7 Line traceability",
+    "industry": "Manufacturing · Line traceability",
     "cats": [
       "rfid",
       "automation",
       "dotnet"
     ],
-    "short": "Each pallet needed unique genealogy data written to its RFID tag \u2014 without slowing or stopping the conveyor.",
+    "short": "Each pallet needed unique genealogy data written to its RFID tag — without slowing or stopping the conveyor.",
     "problem": "Every pallet needed its component genealogy written to an RFID tag on the move, without stopping or slowing the conveyor.",
     "solution": "An inline UHF RFID cell that uses rotary-encoder position to trigger the antenna, writes 96-bit EPC data to moving pallet tags, verifies each write by reading it back, and ejects pallets whose tags fail or respond with a weak signal.",
     "flow": [
@@ -341,7 +341,7 @@
     ],
     "software": [
       "C# LLRP reader interface",
-      "Multithreaded producer\u2013consumer queue",
+      "Multithreaded producer–consumer queue",
       "EPC hex encoding utilities",
       "SQL part-genealogy database"
     ],
@@ -356,7 +356,7 @@
     "id": "vision",
     "no": "09",
     "title": "Machine Vision Defect Inspection",
-    "industry": "Precision components \u00b7 Quality control",
+    "industry": "Precision components · Quality control",
     "cats": [
       "vision",
       "testing",
@@ -400,46 +400,88 @@
   {
     "id": "gearbox",
     "no": "10",
-    "title": "Gearbox Dynamic Test Bench",
-    "industry": "Gear assemblies \u00b7 Product testing",
+    "title": "Planetary Gearbox Testing System",
+    "industry": "Gear assemblies · Product testing",
     "cats": [
       "testing",
       "automation",
       "dotnet"
     ],
-    "short": "Every gearbox needed a documented endurance and efficiency test, with safe shutdown if limits were exceeded.",
-    "problem": "Each gearbox needed a documented endurance and efficiency test, with protection against overheating or over-torque during the run.",
-    "solution": "An automated bench that ramps drive speed through a VFD, samples torque, RPM and bearing temperature over Modbus RTU, plots torque-vs-RPM curves live, and trips a safe shutdown with brake lock if thermal or torque limits are breached \u2014 then issues a PDF test certificate.",
+    "short": "Planetary gearboxes need four different tests, run from one place, with a report for every result.",
+    "problem": "Run-In, Backlash, Backdriving and Run-Out tests each produce their own results. Operators need to select and start a test at the machine and get a consistent report without handling data files by hand.",
+    "solution": "A Windows application that works alongside the machine’s Mitsubishi PLC and Pro-face HMI. The operator selects and starts the test on the HMI. The application follows the test status from the PLC over SLMP, loads the result file once the test is complete, calculates the results and creates a PDF report. Currently in development.",
     "flow": [
-      "VFD speed ramp",
-      "Modbus RTU sampling",
-      "Torque vs RPM",
-      "Limit trips",
-      "PDF certificate"
+      "Select test on HMI",
+      "PLC runs the test",
+      "Test completed signal",
+      "Load CSV results",
+      "PDF report"
     ],
     "features": [
-      "Continuous Modbus RTU polling of torque transducers and encoders",
-      "Automated motor speed ramp via VFD serial commands",
-      "Real-time torque-vs-RPM curves",
-      "Automatic shutdown and brake lock on thermal or torque trip"
+      "Four tests in one application: Run-In, Backlash, Backdriving and Run-Out",
+      "Test selection and start from the Pro-face HMI",
+      "Results loaded only after the PLC reports the test complete",
+      "Automatic PDF report, with files kept on the local PC"
     ],
     "hardware": [
-      "HBM torque flange sensor",
-      "ABB 7.5 kW VFD",
-      "PT100 temperature transmitters",
-      "High-resolution encoders"
+      "Mitsubishi FX5U PLC",
+      "Pro-face HMI"
     ],
     "software": [
-      "C# WPF (.NET 8)",
-      "SkiaSharp waveform rendering",
-      "Modbus RTU master",
-      "Automated PDF certificates"
+      "C# WinForms (.NET Framework 4.8)",
+      "SLMP communication with the PLC",
+      "CSV result import",
+      "Automatic PDF reports"
     ],
     "tags": [
-      "Test bench",
-      "Modbus RTU",
-      "VFD control",
-      "Live charts"
+      "In development",
+      "Mitsubishi PLC",
+      "SLMP",
+      "PDF reports"
+    ]
+  },
+  {
+    "id": "multigauge",
+    "no": "11",
+    "title": "Auto Multi Gauge – Shift Box Inspection",
+    "industry": "Automotive components · Gauge inspection",
+    "cats": [
+      "vision",
+      "testing",
+      "automation",
+      "dotnet"
+    ],
+    "short": "Shift box inspection on two stations, with one camera, one operator application and a saved record.",
+    "problem": "Shift boxes are gauged on separate left-hand and right-hand stations. Both need to work with the same PLC and camera, and every inspection needs a record that can be found later.",
+    "solution": "A Windows application that connects the LHS and RHS stations, a Mitsubishi PLC and one shared Banner camera. It exchanges station signals with the PLC through MX Component, collects the inspection results and saves them with the scan status in SQL Server. Safety functions stay in the PLC and hardwired system. Currently in development.",
+    "flow": [
+      "LHS / RHS station",
+      "PLC signals",
+      "Camera inspection",
+      "Result + scan status",
+      "SQL Server record"
+    ],
+    "features": [
+      "LHS and RHS stations handled in one application",
+      "One Banner camera shared by both stations",
+      "Scan status saved with the inspection record",
+      "Safety functions kept in the PLC and hardwired system"
+    ],
+    "hardware": [
+      "Mitsubishi PLC",
+      "Banner vision camera"
+    ],
+    "software": [
+      "C# WinForms (.NET Framework 4.8)",
+      "Mitsubishi MX Component",
+      "SQL Server inspection records",
+      "Configurable application settings"
+    ],
+    "tags": [
+      "In development",
+      "Mitsubishi PLC",
+      "Banner camera",
+      "SQL Server"
     ]
   }
 ]
