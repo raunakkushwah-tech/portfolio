@@ -366,9 +366,10 @@ ul,ol{padding-left:1.3em}
 .count{grid-column:1/-1;font-size:.88rem;color:var(--steel);margin:0}
 .project-card.is-entering{animation:cardIn .5s var(--ease-out) both}
 @keyframes cardIn{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
-.grid-cta{grid-column:span 2;position:relative;display:flex;align-items:center;justify-content:space-between;gap:28px;padding:clamp(28px,4vw,44px);border-radius:var(--r-l);background:radial-gradient(ellipse 70% 120% at 100% 0,#21468c 0,transparent 60%),var(--ink);color:#fff}
+.grid-cta{grid-column:1/-1;position:relative;display:flex;align-items:center;justify-content:space-between;gap:28px;padding:clamp(28px,4vw,44px);border-radius:var(--r-l);background:radial-gradient(ellipse 70% 120% at 100% 0,#21468c 0,transparent 60%),var(--ink);color:#fff}
 .grid-cta h3{font-size:clamp(1.5rem,2.4vw,2rem);font-stretch:110%}
 .grid-cta p{color:var(--steel-ink);margin:0}
+.grid-cta .btn{flex:none;white-space:nowrap}
 .filtered .grid-cta{display:none}
 .empty{text-align:center;padding:56px 20px;border:1px dashed #b9c7da;border-radius:var(--r-l)}
 .empty>.ui-icon{width:40px;height:40px;color:var(--steel);margin-bottom:12px}
@@ -593,7 +594,7 @@ nav.foot-col a .ui-icon{display:none}
   .svc-icon{width:44px;height:44px;border-radius:12px}
   .svc-text{grid-column:2;font-size:.95rem}
   .svc-go{grid-column:2;grid-row:auto;margin-top:6px}
-  .grid.three,.featured-grid,.ps-grid,.spec-grid,.two-panels,.pager,.fields{grid-template-columns:1fr}
+  .grid.three,.featured-grid,.ps-grid,.spec-grid,.two-panels,.pager,.fields{grid-template-columns:minmax(0,1fr)}
   .card{padding:24px}
   .flow{grid-template-columns:1fr;gap:0}
   .flow{grid-template-columns:1fr}
